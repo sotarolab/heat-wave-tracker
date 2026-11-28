@@ -420,18 +420,18 @@
   "high_departure_f": 6
  },
  "KSAT": {
-  "period_label": "Yesterday",
-  "date": "November 27 2026",
-  "high_actual_f": 67,
+  "period_label": "Today",
+  "date": "November 28 2026",
+  "high_actual_f": 50,
   "high_normal_f": 68,
-  "high_departure_f": -1
+  "high_departure_f": -18
  },
  "KAUS": {
-  "period_label": "Yesterday",
-  "date": "November 27 2026",
-  "high_actual_f": 69,
+  "period_label": "Today",
+  "date": "November 28 2026",
+  "high_actual_f": 49,
   "high_normal_f": 68,
-  "high_departure_f": 1
+  "high_departure_f": -19
  },
  "KACT": {
   "period_label": "Yesterday",
@@ -490,11 +490,11 @@
   "high_departure_f": 9
  },
  "KTUL": {
-  "period_label": "Yesterday",
-  "date": "November 27 2026",
-  "high_actual_f": 63,
-  "high_normal_f": 57,
-  "high_departure_f": 6
+  "period_label": "Today",
+  "date": "November 28 2026",
+  "high_actual_f": 50,
+  "high_normal_f": 56,
+  "high_departure_f": -6
  },
  "KLAW": {
   "period_label": "Yesterday",
@@ -791,11 +791,11 @@
   "high_departure_f": 6
  },
  "KFSM": {
-  "period_label": "Yesterday",
-  "date": "November 27 2026",
-  "high_actual_f": 61,
-  "high_normal_f": 59,
-  "high_departure_f": 2
+  "period_label": "Today",
+  "date": "November 28 2026",
+  "high_actual_f": 40,
+  "high_normal_f": 58,
+  "high_departure_f": -18
  },
  "KTXK": {
   "period_label": "Yesterday",
@@ -805,11 +805,11 @@
   "high_departure_f": 4
  },
  "KDEN": {
-  "period_label": "Yesterday",
-  "date": "November 27 2026",
-  "high_actual_f": 63,
+  "period_label": "Today",
+  "date": "November 28 2026",
+  "high_actual_f": 52,
   "high_normal_f": 48,
-  "high_departure_f": 15
+  "high_departure_f": 4
  },
  "KCOS": {
   "period_label": "Yesterday",
@@ -838,13 +838,6 @@
   "high_actual_f": 60,
   "high_normal_f": 52,
   "high_departure_f": 8
- },
- "KTUS": {
-  "period_label": "Yesterday",
-  "date": "November 27 2026",
-  "high_actual_f": 76,
-  "high_normal_f": 70,
-  "high_departure_f": 6
  },
  "KPHX": {
   "period_label": "Yesterday",
@@ -882,15 +875,15 @@
   "high_departure_f": 7
  },
  "KBOI": {
-  "period_label": "Yesterday",
-  "date": "November 27 2026",
-  "high_actual_f": 50,
-  "high_normal_f": 44,
-  "high_departure_f": 6
+  "period_label": "Today",
+  "date": "November 28 2026",
+  "high_actual_f": 51,
+  "high_normal_f": 43,
+  "high_departure_f": 8
  },
  "KTWF": {
-  "period_label": "Yesterday",
-  "date": "November 27 2026",
+  "period_label": "Today",
+  "date": "November 28 2026",
   "high_actual_f": 55,
   "high_normal_f": 41,
   "high_departure_f": 14
@@ -910,11 +903,11 @@
   "high_departure_f": 11
  },
  "KBIL": {
-  "period_label": "Yesterday",
-  "date": "November 27 2026",
-  "high_actual_f": 55,
+  "period_label": "Today",
+  "date": "November 28 2026",
+  "high_actual_f": 43,
   "high_normal_f": 41,
-  "high_departure_f": 14
+  "high_departure_f": 2
  },
  "KGTF": {
   "period_label": "Yesterday",
@@ -922,13 +915,6 @@
   "high_actual_f": 49,
   "high_normal_f": 40,
   "high_departure_f": 9
- },
- "KMSO": {
-  "period_label": "Yesterday",
-  "date": "November 27 2026",
-  "high_actual_f": 42,
-  "high_normal_f": 35,
-  "high_departure_f": 7
  },
  "KHLN": {
   "period_label": "Yesterday",
