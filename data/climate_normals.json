@@ -413,18 +413,18 @@
   "high_departure_f": -7
  },
  "KSAT": {
-  "period_label": "Yesterday",
-  "date": "December 14 2026",
-  "high_actual_f": 57,
+  "period_label": "Today",
+  "date": "December 15 2026",
+  "high_actual_f": 39,
   "high_normal_f": 65,
-  "high_departure_f": -8
+  "high_departure_f": -26
  },
  "KAUS": {
-  "period_label": "Yesterday",
-  "date": "December 14 2026",
-  "high_actual_f": 54,
+  "period_label": "Today",
+  "date": "December 15 2026",
+  "high_actual_f": 41,
   "high_normal_f": 64,
-  "high_departure_f": -10
+  "high_departure_f": -23
  },
  "KACT": {
   "period_label": "Yesterday",
@@ -483,11 +483,11 @@
   "high_departure_f": -2
  },
  "KTUL": {
-  "period_label": "Yesterday",
-  "date": "December 14 2026",
-  "high_actual_f": 50,
+  "period_label": "Today",
+  "date": "December 15 2026",
+  "high_actual_f": 38,
   "high_normal_f": 51,
-  "high_departure_f": -1
+  "high_departure_f": -13
  },
  "KLAW": {
   "period_label": "Yesterday",
@@ -762,6 +762,13 @@
   "high_normal_f": 47,
   "high_departure_f": 2
  },
+ "KLEX": {
+  "period_label": "Yesterday",
+  "date": "December 14 2026",
+  "high_actual_f": 60,
+  "high_normal_f": 46,
+  "high_departure_f": 14
+ },
  "KBWG": {
   "period_label": "Yesterday",
   "date": "December 14 2026",
@@ -777,11 +784,11 @@
   "high_departure_f": -9
  },
  "KFSM": {
-  "period_label": "Yesterday",
-  "date": "December 14 2026",
-  "high_actual_f": 45,
+  "period_label": "Today",
+  "date": "December 15 2026",
+  "high_actual_f": 34,
   "high_normal_f": 53,
-  "high_departure_f": -8
+  "high_departure_f": -19
  },
  "KTXK": {
   "period_label": "Yesterday",
@@ -791,11 +798,11 @@
   "high_departure_f": -8
  },
  "KDEN": {
-  "period_label": "Yesterday",
-  "date": "December 14 2026",
-  "high_actual_f": 35,
-  "high_normal_f": 44,
-  "high_departure_f": -9
+  "period_label": "Today",
+  "date": "December 15 2026",
+  "high_actual_f": 28,
+  "high_normal_f": 43,
+  "high_departure_f": -15
  },
  "KCOS": {
   "period_label": "Yesterday",
@@ -823,13 +830,6 @@
   "date": "December 14 2026",
   "high_actual_f": 39,
   "high_normal_f": 47,
-  "high_departure_f": -8
- },
- "KTUS": {
-  "period_label": "Yesterday",
-  "date": "December 14 2026",
-  "high_actual_f": 57,
-  "high_normal_f": 65,
   "high_departure_f": -8
  },
  "KPHX": {
@@ -868,18 +868,18 @@
   "high_departure_f": 9
  },
  "KBOI": {
-  "period_label": "Yesterday",
-  "date": "December 14 2026",
-  "high_actual_f": 38,
-  "high_normal_f": 39,
-  "high_departure_f": -1
+  "period_label": "Today",
+  "date": "December 15 2026",
+  "high_actual_f": 42,
+  "high_normal_f": 38,
+  "high_departure_f": 4
  },
  "KTWF": {
-  "period_label": "Yesterday",
-  "date": "December 14 2026",
-  "high_actual_f": 44,
-  "high_normal_f": 37,
-  "high_departure_f": 7
+  "period_label": "Today",
+  "date": "December 15 2026",
+  "high_actual_f": 41,
+  "high_normal_f": 36,
+  "high_departure_f": 5
  },
  "KLWS": {
   "period_label": "Yesterday",
@@ -896,11 +896,11 @@
   "high_departure_f": 2
  },
  "KBIL": {
-  "period_label": "Yesterday",
-  "date": "December 14 2026",
-  "high_actual_f": 38,
+  "period_label": "Today",
+  "date": "December 15 2026",
+  "high_actual_f": 41,
   "high_normal_f": 36,
-  "high_departure_f": 2
+  "high_departure_f": 5
  },
  "KGTF": {
   "period_label": "Yesterday",
@@ -908,13 +908,6 @@
   "high_actual_f": 45,
   "high_normal_f": 35,
   "high_departure_f": 10
- },
- "KMSO": {
-  "period_label": "Yesterday",
-  "date": "December 14 2026",
-  "high_actual_f": 35,
-  "high_normal_f": 31,
-  "high_departure_f": 4
  },
  "KHLN": {
   "period_label": "Yesterday",
@@ -1050,17 +1043,24 @@
   "high_departure_f": 11
  },
  "KSNA": {
-  "period_label": "Today",
+  "period_label": "Yesterday",
   "date": "December 14 2026",
   "high_actual_f": 78,
   "high_normal_f": 66,
   "high_departure_f": 12
  },
  "KSAN": {
-  "period_label": "Today",
+  "period_label": "Yesterday",
   "date": "December 14 2026",
   "high_actual_f": 71,
   "high_normal_f": 66,
+  "high_departure_f": 5
+ },
+ "KPSP": {
+  "period_label": "Yesterday",
+  "date": "December 14 2026",
+  "high_actual_f": 74,
+  "high_normal_f": 69,
   "high_departure_f": 5
  }
 }
